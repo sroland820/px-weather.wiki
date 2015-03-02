@@ -8,7 +8,9 @@
 
 #Research. Find other weather site/apps/ channels, etc. **not** listed
 
-* Pros and Cons of each
+* Pros and Cons of each?
+* Pros and Cons of each?
+* Pros and Cons of each?
 
 
 
