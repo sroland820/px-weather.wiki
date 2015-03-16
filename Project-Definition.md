@@ -4,13 +4,9 @@
 
 # What will be different about MY weather site/app?
 
-*.....NotSure! Need to Research!
+*It's straight forward and insanely simple.  
 
-#Research. Find other weather site/apps/ channels, etc. **not** listed
 
-* Pros and Cons of each?
-* Pros and Cons of each?
-* Pros and Cons of each?
 
 
 
